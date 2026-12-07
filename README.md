@@ -1,103 +1,107 @@
-<div align="center">
+<h1 align="center">Diego Rojas</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Diego%20Rojas&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Engineer%20%7C%20AI%2FML%20%7C%20Full-Stack&descAlignY=52&descAlign=50" width="100%"/>
+<p align="center">
+  <b>AI Engineer</b> · I build RAG systems, LLM agents and on-device AI that run in production<br>
+  Lima, Peru 🇵🇪 · Universidad Nacional de Ingeniería
+</p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=6E57F7&center=true&vCenter=true&width=600&lines=Building+systems+that+actually+scale+%F0%9F%9A%80;AI%2FML+engineer+who+ships+to+prod;Full-stack+%2B+DevOps+%2B+Cloud+native;Open-source+contributor+%F0%9F%A6%BE;Linux+power+user+since+day+one)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://www.linkedin.com/in/diegorojasvera/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:diegoalonsorv02@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Hackathon_podiums-8-F5B700?style=for-the-badge" alt="8 hackathon podiums">
+  <img src="https://img.shields.io/badge/1st_places-4-2EA043?style=for-the-badge" alt="4 first places">
+</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=DiegoRojasVera2002&color=6E57F7&style=flat-square&label=Profile+Views)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diegorojasvera/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:diegoalonsorv02@gmail.com)
+```python
+class Diego:
+    role       = "AI Engineer"
+    focus      = ["RAG & retrieval", "multi-agent systems", "LLM serving", "on-device vision models"]
+    principles = ["measure before you claim", "spec before code", "ship it, then make it fast"]
+    track      = "8 hackathon podiums · 4 first places · 2nd in LATAM (Huawei, Brazil)"
+    off_hours  = "chess ♟️ (1st place, UNI university tournament)"
+```
 
-</div>
+Real-world problems → AI systems people actually use. Right model for the constraint, proven with
+benchmarks, shipped end to end.
 
 ---
 
-<h2>AI Engineer obsessed with building systems that actually work in the real world — multi-agent pipelines, RAG architectures, and LLM inference at scale. Google TensorFlow Developer certified. I contribute to open source because I genuinely believe software built in public moves faster and breaks less. When I'm not coding I'm playing chess or grinding DSA problems. Currently based in Lima, Peru 🇵🇪</h2>
+## 🏆 Competitions
+
+```console
+$ git log --grep="podium" --oneline | wc -l
+8
+```
+
+| | Competition | Organizer | Date |
+|:-:|---|---|---|
+| 🥇 | **1st National Place, PeruHub Digital** | PeruHub | Nov 2025 |
+| 🥈 | **2nd Place LATAM, Huawei Developer Competition** (Brazil) | Huawei Cloud Brasil | Oct 2025 |
+| 🥈 | **2nd Place, HackaIzi** | Izipay | Sep 2025 |
+| 🥇 | **1st Place, NTT DATA × NEAR Hackathon: Blockchain AI Innovator** | NTT DATA | May 2025 |
+| 🥉 | **3rd Place, Huawei Cloud Developer Competition** | Huawei Cloud | Dec 2024 |
+| 🥇 | **1st Place, [Datathon Laboratech](https://github.com/DiegoRojasVera2002/DatathonLaboratech)** | Ministry of Labor of Peru (MTPE) | Nov 2024 |
+| 🥈 | **2nd Place, Hackathon LUPIC 2024** | FIEE, UNI | Sep 2024 |
+| 🥇 | **1st Place, ABET Project Fair 2023-2** | FIEE, UNI | Dec 2023 |
+| 🏅 | Top 8, [Factored Datathon 2024](https://aritek-solutions-datathon.web.app/index.html) | Factored | Sep 2024 |
+| 🏅 | Top 10 anti-corruption solutions, Hackathon Contraloría | Comptroller General of Peru | Dec 2023 |
+
+🚀 Now competing: **Huawei ICT Competition 2025–2026** with PathsAI · 🎓 Google TensorFlow Developer Certificate
 
 ---
 
-## `$ whoami`
+## ⭐ Featured work
+
+```console
+$ ls ~/projects --sort=impact
+```
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🔎 **[RAG-Engine](https://github.com/DiegoRojasVera2002/RAG-Engine)** | ChunkRAG paper implemented and benchmarked: **+60% factual accuracy** | `Python` `Qdrant` `RAGAS` |
+| ⚡ **[embeddings-gpu-sagemaker](https://github.com/DiegoRojasVera2002/embeddings-gpu-sagemaker)** | Embedding serving on AWS GPUs, **10× faster** than PyTorch *(team)* | `SageMaker` `HF TEI` `Rust` |
+| 👁️ **[PathsAI Vision](https://github.com/DiegoRojasVera2002/Qwen3-VL-2B-llama.cpp-android)** | Vision AI that describes the world to blind people, **100% offline** on a phone | `llama.cpp` `Qwen3-VL` `Android` |
+| 🏦 **[Zenit](https://github.com/DiegoRojasVera2002/factored-hackathon-2026-zenit)** | AI customer service for banks; I owned fraud ML and analytics *(team)* | `AWS` `Databricks` `LLM agents` |
+| 🎓 **[becas-pwa](https://github.com/DiegoRojasVera2002/becas-pwa)** | An LLM reads scholarships from a link and reminds you before the deadline | `Next.js` `Supabase` `OpenAI` |
+| 📚 **[ddia-v2-notes](https://github.com/DiegoRojasVera2002/ddia-v2-notes)** | *Designing Data-Intensive Applications*, made visual · [live ↗](https://ddia-v2-notes.vercel.app) | `Next.js` `Supabase` `Excalidraw` |
+| 🛠️ **[vermd](https://github.com/DiegoRojasVera2002/vermd)** | `vermd` in any folder → Markdown and Mermaid rendered in your browser | `Bash` `Node.js` |
+| 📖 **[lexilibro](https://github.com/DiegoRojasVera2002/lexilibro)** | Learn English from the book you're reading, with spaced repetition | `Next.js` `OpenRouter` |
+| 💳 **[interbank-notifications-android](https://github.com/DiegoRojasVera2002/interbank-notifications-android)** | Private spending log from bank notifications, which never leave the phone | `Kotlin` `SQLite` |
+
+<details>
+<summary><code>$ ls ~/projects --all</code></summary>
 
 <br>
 
-### 📍 Lima, Peru &nbsp;🇵🇪
-### 💼 AI Engineer @ Indra — Multi-agent · RAG · LLM inference
-### 💻 Python · TypeScript · Rust · C++
-### 🐧 Fedora Linux &nbsp;·&nbsp; Open Source contributor
-### ♟️ Chess &nbsp;·&nbsp; DSA &nbsp;·&nbsp; ☕ `Infinity`
+| Project | In one line |
+|---|---|
+| [ai-english-tutor](https://github.com/DiegoRojasVera2002/ai-english-tutor) | Speak English out loud; Whisper transcribes you locally in real time |
+| [lancedb-clip-image-search](https://github.com/DiegoRojasVera2002/lancedb-clip-image-search) | Find photos by describing them ("a dog on the beach") |
+| [AlertaGo](https://github.com/DiegoRojasVera2002/AlertaGo) | Waze-style traffic alerts with geospatial queries (FastAPI + PostGIS) |
+| [extension-interviewer](https://github.com/DiegoRojasVera2002/extension-interviewer) | Chrome extension: live transcription of any meeting tab |
+| [screenshot-llm-extension](https://github.com/DiegoRojasVera2002/screenshot-llm-extension) | One shortcut sends your screen to GPT-4o Vision |
+| [pathsai-app](https://github.com/DiegoRojasVera2002/pathsai-app) | PathsAI mobile prototype: voice assistant and guided routes |
+| [Wi-ay](https://github.com/DiegoRojasVera2002/Wi-ay) | Learn by solving real company challenges, with auto-graded code |
+| [cuadernito](https://github.com/DiegoRojasVera2002/cuadernito) | Minimal notebook for links, notes and tasks |
+| [energia](https://github.com/DiegoRojasVera2002/energia) | Home energy analytics and savings prototype |
 
-<br>
-
----
-
-## `$ tech --stack`
-
-### ⚡ Core Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,rust,cpp&theme=dark" />
-</p>
-
-### 🧠 AI / ML
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-</p>
-
-### 🌐 Backend & APIs
-<p>
-  <img src="https://skillicons.dev/icons?i=django,flask,nodejs,graphql,nginx&theme=dark" />
-</p>
-
-### 🎨 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,electron,figma&theme=dark" />
-</p>
-
-### 🗄️ Databases & Messaging
-<p>
-  <img src="https://skillicons.dev/icons?i=postgresql,mysql,redis,kafka,rabbitmq&theme=dark" />
-</p>
-
-### ☁️ Cloud & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,heroku&theme=dark" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-</p>
-
-### 🛠️ Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,linux,bash,selenium&theme=dark" />
-</p>
+</details>
 
 ---
 
-## `$ git stats`
+## 🧰 Stack
 
-<div align="center">
+| | |
+|---|---|
+| **AI / LLM** | OpenAI · Amazon Bedrock · LangGraph · LangChain · LlamaIndex · DSPy · RAGAS · Cohere Rerank |
+| **Retrieval & inference** | Qdrant · LanceDB · Hugging Face TEI · llama.cpp · faster-whisper · AWS SageMaker |
+| **Backend & data** | Python · FastAPI · PostgreSQL / PostGIS · Supabase · Databricks |
+| **Frontend & mobile** | TypeScript · Next.js · React · SvelteKit · Tailwind · Kotlin / Android · Expo |
+| **Infra** | AWS · Docker · Vercel · GitHub Actions · Linux |
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=DiegoRojasVera2002&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiegoRojasVera2002&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiegoRojasVera2002/DiegoRojasvera2002/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/DiegoRojasVera2002/DiegoRojasvera2002/output/github-contribution-grid-snake.svg">
+</picture>
 
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=DiegoRojasVera2002&theme=tokyonight&hide_border=true)](https://github.com/DiegoRojasVera2002)
-
-</div>
-
-<div align="center">
-
-
-</div>
-
----
-
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
-
-</div>
+<p align="center"><i>Building something with RAG, agents or accessibility? Let's talk. <a href="https://www.linkedin.com/in/diegorojasvera/">LinkedIn</a></i></p>
