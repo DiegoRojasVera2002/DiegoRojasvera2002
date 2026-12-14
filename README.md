@@ -64,6 +64,7 @@ $ ls ~/projects --sort=impact
 | 🏦 **[Zenit](https://github.com/DiegoRojasVera2002/factored-hackathon-2026-zenit)** | AI customer service for banks; I owned fraud ML and analytics *(team)* | `AWS` `Databricks` `LLM agents` |
 | 🎓 **[becas-pwa](https://github.com/DiegoRojasVera2002/becas-pwa)** | An LLM reads scholarships from a link and reminds you before the deadline | `Next.js` `Supabase` `OpenAI` |
 | 📚 **[ddia-v2-notes](https://github.com/DiegoRojasVera2002/ddia-v2-notes)** | *Designing Data-Intensive Applications*, made visual · [live ↗](https://ddia-v2-notes.vercel.app) | `Next.js` `Supabase` `Excalidraw` |
+| 🎬 **[cine-3d](https://github.com/DiegoRojasVera2002/cine-3d)** | 3D movie theater: sit in any seat, see the screen from there, buy tickets · [live ↗](https://cine-3d.vercel.app) | `Next.js` `Three.js` `R3F` |
 | 🛠️ **[vermd](https://github.com/DiegoRojasVera2002/vermd)** | `vermd` in any folder → Markdown and Mermaid rendered in your browser | `Bash` `Node.js` |
 | 📖 **[lexilibro](https://github.com/DiegoRojasVera2002/lexilibro)** | Learn English from the book you're reading, with spaced repetition | `Next.js` `OpenRouter` |
 | 💳 **[interbank-notifications-android](https://github.com/DiegoRojasVera2002/interbank-notifications-android)** | Private spending log from bank notifications, which never leave the phone | `Kotlin` `SQLite` |
